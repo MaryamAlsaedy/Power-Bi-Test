@@ -1,0 +1,210 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/report/3.0.0/schema.json",
+  "themeCollection": {
+    "baseTheme": {
+      "name": "CY24SU10",
+      "reportVersionAtImport": {
+        "visual": "1.8.97",
+        "report": "2.0.97",
+        "page": "1.3.97"
+      },
+      "type": "SharedResources"
+    },
+    "customTheme": {
+      "name": "Theme_2_-_Light6609382038417604.json",
+      "reportVersionAtImport": {
+        "visual": "1.8.97",
+        "report": "2.0.97",
+        "page": "1.3.97"
+      },
+      "type": "RegisteredResources"
+    }
+  },
+  "objects": {
+    "section": [
+      {
+        "properties": {
+          "verticalAlignment": {
+            "expr": {
+              "Literal": {
+                "Value": "'Top'"
+              }
+            }
+          }
+        }
+      }
+    ],
+    "outspacePane": [
+      {
+        "properties": {
+          "expanded": {
+            "expr": {
+              "Literal": {
+                "Value": "true"
+              }
+            }
+          },
+          "visible": {
+            "expr": {
+              "Literal": {
+                "Value": "true"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "publicCustomVisuals": [
+    "bubbleChartEEDCDFA388784AEEAB47972BC1626196"
+  ],
+  "resourcePackages": [
+    {
+      "name": "SharedResources",
+      "type": "SharedResources",
+      "items": [
+        {
+          "name": "CY24SU10",
+          "path": "BaseThemes/CY24SU10.json",
+          "type": "BaseTheme"
+        }
+      ]
+    },
+    {
+      "name": "RegisteredResources",
+      "type": "RegisteredResources",
+      "items": [
+        {
+          "name": "Etemad8478869792206731.png",
+          "path": "Etemad8478869792206731.png",
+          "type": "Image"
+        },
+        {
+          "name": "Overview_(2)7695940464996784.svg",
+          "path": "Overview_(2)7695940464996784.svg",
+          "type": "Image"
+        },
+        {
+          "name": "icons8-create-486227614783573154.png",
+          "path": "icons8-create-486227614783573154.png",
+          "type": "Image"
+        },
+        {
+          "name": "plus_(New)7495966966651009.png",
+          "path": "plus_(New)7495966966651009.png",
+          "type": "Image"
+        },
+        {
+          "name": "spending9817572303771684.png",
+          "path": "spending9817572303771684.png",
+          "type": "Image"
+        },
+        {
+          "name": "tender6323884670489788.png",
+          "path": "tender6323884670489788.png",
+          "type": "Image"
+        },
+        {
+          "name": "Theme_2_-_Light6609382038417604.json",
+          "path": "Theme_2_-_Light6609382038417604.json",
+          "type": "CustomTheme"
+        },
+        {
+          "name": "Evaluation41233902606694817.png",
+          "path": "Evaluation41233902606694817.png",
+          "type": "Image"
+        },
+        {
+          "name": "proposal5821828070787283.png",
+          "path": "proposal5821828070787283.png",
+          "type": "Image"
+        },
+        {
+          "name": "competition3964621917887263.png",
+          "path": "competition3964621917887263.png",
+          "type": "Image"
+        },
+        {
+          "name": "participation7944788466114916.png",
+          "path": "participation7944788466114916.png",
+          "type": "Image"
+        },
+        {
+          "name": "award9348776714693126.png",
+          "path": "award9348776714693126.png",
+          "type": "Image"
+        },
+        {
+          "name": "rate21420213920319942.png",
+          "path": "rate21420213920319942.png",
+          "type": "Image"
+        },
+        {
+          "name": "share4944782989580443.png",
+          "path": "share4944782989580443.png",
+          "type": "Image"
+        },
+        {
+          "name": "award_value15673703203729428.png",
+          "path": "award_value15673703203729428.png",
+          "type": "Image"
+        },
+        {
+          "name": "Frame_1_(1)717067049709713.png",
+          "path": "Frame_1_(1)717067049709713.png",
+          "type": "Image"
+        },
+        {
+          "name": "Frame_1_(4)6705770411742806.png",
+          "path": "Frame_1_(4)6705770411742806.png",
+          "type": "Image"
+        },
+        {
+          "name": "close7962760302932377.png",
+          "path": "close7962760302932377.png",
+          "type": "Image"
+        },
+        {
+          "name": "Frame_227399584133853805.png",
+          "path": "Frame_227399584133853805.png",
+          "type": "Image"
+        },
+        {
+          "name": "close7590134561625042.png",
+          "path": "close7590134561625042.png",
+          "type": "Image"
+        },
+        {
+          "name": "Frame_34095872899720101.png",
+          "path": "Frame_34095872899720101.png",
+          "type": "Image"
+        },
+        {
+          "name": "close9338522743556741.png",
+          "path": "close9338522743556741.png",
+          "type": "Image"
+        }
+      ]
+    }
+  ],
+  "settings": {
+    "useStylableVisualContainerHeader": true,
+    "exportDataMode": "AllowSummarized",
+    "defaultFilterActionIsDataFilter": true,
+    "defaultDrillFilterOtherVisuals": true,
+    "useCrossReportDrillthrough": true,
+    "allowChangeFilterTypes": true,
+    "useEnhancedTooltips": true,
+    "useScaledTooltips": true,
+    "useDefaultAggregateDisplayName": true,
+    "customMemoryLimit": "1048576",
+    "customTimeoutLimit": "225"
+  },
+  "slowDataSourceSettings": {
+    "isCrossHighlightingDisabled": false,
+    "isSlicerSelectionsButtonEnabled": false,
+    "isFilterSelectionsButtonEnabled": false,
+    "isFieldWellButtonEnabled": false,
+    "isApplyAllButtonEnabled": false
+  }
+}

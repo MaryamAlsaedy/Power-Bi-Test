@@ -1,0 +1,980 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.0.0/schema.json",
+  "name": "408d1bbe3a5c8685004a",
+  "displayName": " AWARDING NSJ  VS COMPETITOR DETALS",
+  "displayOption": "FitToPage",
+  "height": 753,
+  "width": 1600,
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "9db7f524bc0c5aced33b",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Par_Customer"
+              }
+            },
+            "Property": "_Par_Customer"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "Drillthrough"
+      },
+      {
+        "name": "49a8f06e1ede42a5322b",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Par_NSJ_Measures"
+              }
+            },
+            "Property": "_Measure"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "Drillthrough"
+      },
+      {
+        "name": "92951487bb004d4d2094",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Fact_Tenders"
+              }
+            },
+            "Property": "Classification"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "Drillthrough"
+      },
+      {
+        "name": "e85022f4bb54d0918510",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Dim_Activities"
+              }
+            },
+            "Property": "Main_Activity"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "Drillthrough"
+      },
+      {
+        "name": "2eefde4a373508e0b6ad",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Dim_Activities"
+              }
+            },
+            "Property": "Sub_Activity"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "Drillthrough"
+      },
+      {
+        "name": "7950073a04b62e6d3ad4",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Par_XComp_Measures"
+              }
+            },
+            "Property": "_Measure"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "Drillthrough"
+      },
+      {
+        "name": "454a9b9fc66490c08bc7",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "Proposal Value - NSJ"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "Drillthrough"
+      },
+      {
+        "name": "c7a76adbd85776453aa5",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "Proposal Value - X Competitor (Filtered)"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "Drillthrough"
+      },
+      {
+        "name": "601b5a3900c2805cb0b3",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "Awarded Value - NSJ"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "Drillthrough"
+      },
+      {
+        "name": "969df614c23769d0607d",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "Awarded Value - X Competitor (Filtered)"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "Drillthrough"
+      },
+      {
+        "name": "bb87310191664ac40616",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "Market Share % - NSJ"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "Drillthrough"
+      },
+      {
+        "name": "56f5e6f8cbd191e82047",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "Market Share % - X Competitor (Filtered)"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "Drillthrough"
+      },
+      {
+        "name": "cfe0b6deda7e82450379",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Fact_Tenders"
+              }
+            },
+            "Property": "Name"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "Drillthrough"
+      },
+      {
+        "name": "c164e9cd3dda5b7db5e4",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "X Wins vs Naseej"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "Drillthrough"
+      },
+      {
+        "name": "fc8a7c47b0eeba0b8022",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "Naseej Wins vs X"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "Drillthrough"
+      },
+      {
+        "name": "91b04b78ca7a6a260ed0",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "# Participated Tenders - NSJ"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "Drillthrough"
+      },
+      {
+        "name": "f5111239bbcccee9379c",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "# Participated Tenders - X Competitor (Filtered)"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "Drillthrough"
+      },
+      {
+        "name": "8a4e18472ac57208ab45",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "Tenders Fin Qualification % - NSJ"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "Drillthrough"
+      },
+      {
+        "name": "a5bdf8e76e115a9e7822",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "Tenders Fin Qualification % - X Competitor (Filtered)"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "Drillthrough"
+      },
+      {
+        "name": "df44c120a64867bbd834",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "# Awarded Tenders - NSJ"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "Drillthrough"
+      },
+      {
+        "name": "30a351aa1c1190d0b1c8",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "# Awarded Tenders - X Competitor (Filtered)"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "Drillthrough"
+      },
+      {
+        "name": "46eaf87206b08e05a6c3",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "# Tech Qualified Tenders - X Competitor (Filtered)"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "Drillthrough"
+      },
+      {
+        "name": "82ec24e304b5ec07612b",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "Tenders Tech Qualification % - NSJ"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "Drillthrough"
+      },
+      {
+        "name": "9bc9d3268e39aa7c561d",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "Tenders Tech Qualification % - X Competitor (Filtered)"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "Drillthrough"
+      },
+      {
+        "name": "312c36d4a352052bb700",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Dim_Customers"
+              }
+            },
+            "Property": "Parent_Customer"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "Drillthrough"
+      },
+      {
+        "name": "ef328c525e0adee7cc03",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Dim_Customers"
+              }
+            },
+            "Property": "Market Sector"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "Drillthrough"
+      },
+      {
+        "name": "f43b24e89a74080c0dbb",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Dim_Customers"
+              }
+            },
+            "Property": "Organization Type"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "Drillthrough"
+      },
+      {
+        "name": "24e5fba678c3a86b474c",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Dim_Customers"
+              }
+            },
+            "Property": "Account Class"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "Drillthrough"
+      },
+      {
+        "name": "94966ca1251a8e320903",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Dim_Customers"
+              }
+            },
+            "Property": "Customer_Classification"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "Drillthrough"
+      },
+      {
+        "name": "9a447ec00c0114eee944",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Dim_Customers"
+              }
+            },
+            "Property": "Account Name (En)"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "Drillthrough"
+      }
+    ]
+  },
+  "pageBinding": {
+    "name": "5f7ae6f68e170a1b7d84",
+    "type": "Drillthrough",
+    "parameters": [
+      {
+        "name": "70b39e070e987ebc0e89",
+        "boundFilter": "9db7f524bc0c5aced33b",
+        "fieldExpr": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Par_Customer"
+              }
+            },
+            "Property": "_Par_Customer"
+          }
+        }
+      },
+      {
+        "name": "e9f43915c46510318254",
+        "boundFilter": "49a8f06e1ede42a5322b",
+        "fieldExpr": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Par_NSJ_Measures"
+              }
+            },
+            "Property": "_Measure"
+          }
+        }
+      },
+      {
+        "name": "df5fe1ec0bac649d6310",
+        "boundFilter": "92951487bb004d4d2094",
+        "fieldExpr": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Fact_Tenders"
+              }
+            },
+            "Property": "Classification"
+          }
+        }
+      },
+      {
+        "name": "12cf92a02307eae10010",
+        "boundFilter": "e85022f4bb54d0918510",
+        "fieldExpr": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Dim_Activities"
+              }
+            },
+            "Property": "Main_Activity"
+          }
+        }
+      },
+      {
+        "name": "dd682775036e5d60e41e",
+        "boundFilter": "2eefde4a373508e0b6ad",
+        "fieldExpr": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Dim_Activities"
+              }
+            },
+            "Property": "Sub_Activity"
+          }
+        }
+      },
+      {
+        "name": "38291d3b3eb66e842c27",
+        "boundFilter": "7950073a04b62e6d3ad4",
+        "fieldExpr": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Par_XComp_Measures"
+              }
+            },
+            "Property": "_Measure"
+          }
+        }
+      },
+      {
+        "name": "1bd85769bdd295b8a60c",
+        "boundFilter": "454a9b9fc66490c08bc7",
+        "fieldExpr": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "Proposal Value - NSJ"
+          }
+        }
+      },
+      {
+        "name": "04c1e896601a783ec110",
+        "boundFilter": "c7a76adbd85776453aa5",
+        "fieldExpr": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "Proposal Value - X Competitor (Filtered)"
+          }
+        }
+      },
+      {
+        "name": "9cddedc1e8d5dbe89244",
+        "boundFilter": "601b5a3900c2805cb0b3",
+        "fieldExpr": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "Awarded Value - NSJ"
+          }
+        }
+      },
+      {
+        "name": "8ce5cd3108b5480a70c7",
+        "boundFilter": "969df614c23769d0607d",
+        "fieldExpr": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "Awarded Value - X Competitor (Filtered)"
+          }
+        }
+      },
+      {
+        "name": "c0cb1843949d55912a71",
+        "boundFilter": "bb87310191664ac40616",
+        "fieldExpr": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "Market Share % - NSJ"
+          }
+        }
+      },
+      {
+        "name": "f456320314bae2a316c9",
+        "boundFilter": "56f5e6f8cbd191e82047",
+        "fieldExpr": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "Market Share % - X Competitor (Filtered)"
+          }
+        }
+      },
+      {
+        "name": "9ba5c37e5d0b89db9523",
+        "boundFilter": "cfe0b6deda7e82450379",
+        "fieldExpr": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Fact_Tenders"
+              }
+            },
+            "Property": "Name"
+          }
+        }
+      },
+      {
+        "name": "8616067065505a41a09a",
+        "boundFilter": "c164e9cd3dda5b7db5e4",
+        "fieldExpr": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "X Wins vs Naseej"
+          }
+        }
+      },
+      {
+        "name": "0c2f6e2b2da608079139",
+        "boundFilter": "fc8a7c47b0eeba0b8022",
+        "fieldExpr": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "Naseej Wins vs X"
+          }
+        }
+      },
+      {
+        "name": "ecbf4c53b200713c7a40",
+        "boundFilter": "91b04b78ca7a6a260ed0",
+        "fieldExpr": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "# Participated Tenders - NSJ"
+          }
+        }
+      },
+      {
+        "name": "439633d46a24655c91e6",
+        "boundFilter": "f5111239bbcccee9379c",
+        "fieldExpr": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "# Participated Tenders - X Competitor (Filtered)"
+          }
+        }
+      },
+      {
+        "name": "978e032c17cd81430c2c",
+        "boundFilter": "8a4e18472ac57208ab45",
+        "fieldExpr": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "Tenders Fin Qualification % - NSJ"
+          }
+        }
+      },
+      {
+        "name": "6abe210d94b7dc028ac3",
+        "boundFilter": "a5bdf8e76e115a9e7822",
+        "fieldExpr": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "Tenders Fin Qualification % - X Competitor (Filtered)"
+          }
+        }
+      },
+      {
+        "name": "a8e73c520d67d2c6bbec",
+        "boundFilter": "df44c120a64867bbd834",
+        "fieldExpr": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "# Awarded Tenders - NSJ"
+          }
+        }
+      },
+      {
+        "name": "f80c96e06e0960505d3d",
+        "boundFilter": "30a351aa1c1190d0b1c8",
+        "fieldExpr": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "# Awarded Tenders - X Competitor (Filtered)"
+          }
+        }
+      },
+      {
+        "name": "720099a5783dc62e59c6",
+        "boundFilter": "46eaf87206b08e05a6c3",
+        "fieldExpr": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "# Tech Qualified Tenders - X Competitor (Filtered)"
+          }
+        }
+      },
+      {
+        "name": "56da81c50cdbb4782740",
+        "boundFilter": "82ec24e304b5ec07612b",
+        "fieldExpr": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "Tenders Tech Qualification % - NSJ"
+          }
+        }
+      },
+      {
+        "name": "ac4c962ac54eac6ca056",
+        "boundFilter": "9bc9d3268e39aa7c561d",
+        "fieldExpr": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "Tenders Tech Qualification % - X Competitor (Filtered)"
+          }
+        }
+      },
+      {
+        "name": "bff37697890782e927b2",
+        "boundFilter": "312c36d4a352052bb700",
+        "fieldExpr": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Dim_Customers"
+              }
+            },
+            "Property": "Parent_Customer"
+          }
+        }
+      },
+      {
+        "name": "36a74333ba33019c5d85",
+        "boundFilter": "ef328c525e0adee7cc03",
+        "fieldExpr": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Dim_Customers"
+              }
+            },
+            "Property": "Market Sector"
+          }
+        }
+      },
+      {
+        "name": "35de5abf3790a39007bd",
+        "boundFilter": "f43b24e89a74080c0dbb",
+        "fieldExpr": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Dim_Customers"
+              }
+            },
+            "Property": "Organization Type"
+          }
+        }
+      },
+      {
+        "name": "ab53b019d2b91ed52670",
+        "boundFilter": "24e5fba678c3a86b474c",
+        "fieldExpr": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Dim_Customers"
+              }
+            },
+            "Property": "Account Class"
+          }
+        }
+      },
+      {
+        "name": "13c7f292c302a407c063",
+        "boundFilter": "94966ca1251a8e320903",
+        "fieldExpr": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Dim_Customers"
+              }
+            },
+            "Property": "Customer_Classification"
+          }
+        }
+      },
+      {
+        "name": "06403b124ab184b5481d",
+        "boundFilter": "9a447ec00c0114eee944",
+        "fieldExpr": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Dim_Customers"
+              }
+            },
+            "Property": "Account Name (En)"
+          }
+        }
+      }
+    ],
+    "referenceScope": "CrossReport"
+  },
+  "objects": {
+    "background": [
+      {
+        "properties": {
+          "image": {
+            "image": {
+              "name": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'Overview (2).svg'"
+                  }
+                }
+              },
+              "url": {
+                "expr": {
+                  "ResourcePackageItem": {
+                    "PackageName": "RegisteredResources",
+                    "PackageType": 1,
+                    "ItemName": "Overview_(2)7695940464996784.svg"
+                  }
+                }
+              },
+              "scaling": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'Normal'"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    ],
+    "filterCard": [
+      {
+        "properties": {
+          "border": {
+            "expr": {
+              "Literal": {
+                "Value": "false"
+              }
+            }
+          },
+          "foregroundColor": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "ThemeDataColor": {
+                    "ColorId": 1,
+                    "Percent": 0
+                  }
+                }
+              }
+            }
+          }
+        },
+        "selector": {
+          "id": "Available"
+        }
+      },
+      {
+        "properties": {
+          "border": {
+            "expr": {
+              "Literal": {
+                "Value": "false"
+              }
+            }
+          }
+        },
+        "selector": {
+          "id": "Applied"
+        }
+      }
+    ],
+    "outspacePane": [
+      {
+        "properties": {
+          "border": {
+            "expr": {
+              "Literal": {
+                "Value": "false"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "visibility": "HiddenInViewMode"
+}

@@ -1,0 +1,49 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.2.0/schema.json",
+  "name": "84f2f21916bf76fa7e18",
+  "position": {
+    "x": 821.89679455634564,
+    "y": 721.11452376508123,
+    "z": 26000,
+    "height": 31.277256452461355,
+    "width": 754.12940557601269,
+    "tabOrder": 25000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "البيانات تمثل حوالي 66% فقط من إجمالي بيانات منصة اعتماد، وتشمل المنافسات المباشرة ودعوات نسيج فقط بسبب مستوى الأمان العالي للبيانات المتبقية. ⚠️"
+                  }
+                ],
+                "horizontalTextAlignment": "right"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "100D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

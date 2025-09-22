@@ -1,0 +1,36 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.2.0/schema.json",
+  "name": "03be21e7738c17e4770d",
+  "position": {
+    "x": 1360,
+    "y": 184,
+    "z": 13000,
+    "height": 208,
+    "width": 208,
+    "tabOrder": 13000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Naseej’s awarded value fluctuated significantly between 2020 and 2024, peaking at 119,014,863.16 SAR in 2022, a 5,641.96% increase from the lowest value of 2,072,720.71 SAR in 2023. Tender participation also varied, reaching its highest at 87 in 2024, up 2,075% from the lowest count of 4 in 2023, reflecting strong growth potential.",
+                    "textStyle": {
+                      "fontSize": "9pt"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

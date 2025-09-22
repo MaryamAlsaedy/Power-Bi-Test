@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Etimad Tenders V1"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "24de52ae-718e-428b-9b81-9d06e765a155"
+  }
+}
