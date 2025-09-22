@@ -272,13 +272,18 @@
                       "filterExpressionMetadata": {
                         "expressions": [
                           {
-                            "Column": {
+                            "Aggregation": {
                               "Expression": {
-                                "SourceRef": {
-                                  "Entity": "_Par_Calender"
+                                "Column": {
+                                  "Expression": {
+                                    "SourceRef": {
+                                      "Entity": "Dim_Calender"
+                                    }
+                                  },
+                                  "Property": "Year_Month"
                                 }
                               },
-                              "Property": "_Par_Calender"
+                              "Function": 3
                             }
                           }
                         ],
